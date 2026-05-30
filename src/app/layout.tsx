@@ -5,6 +5,7 @@ import Sidebar from "@/components/Sidebar";
 import Footer from "@/components/Footer";
 import { ThemeProvider } from "@/components/ThemeProvider";
 import WhatsAppButton from "@/components/WhatsAppButton";
+import GlobalScrollAnimator from "@/components/GlobalScrollAnimator";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -49,6 +50,7 @@ export default function RootLayout({
             <Footer />
           </div>
           <WhatsAppButton />
+          <GlobalScrollAnimator />
         </ThemeProvider>
       </body>
     </html>
